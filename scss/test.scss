@@ -1,0 +1,50 @@
+// ========== main container ==========//
+.lang-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  padding: 16px;
+  border-radius: 8px;
+  border: 2px solid #e0e0e0;
+  transition: border-color 0.3s ease;
+  
+  &.is-rtl .lang-textarea {
+    direction: rtl;
+    text-align: right;
+  }
+  
+//   ============== default text-area ===============//
+  .lang-textarea {
+    min-height: 150px;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 2px solid #ccc;
+    resize: vertical;
+    transition: all 0.3s ease;
+    direction: ltr;
+    text-align: left;
+    
+    &:focus {
+      outline: none;
+      border-color: #4361ee;
+      box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.1);
+    }
+  }
+//   ============ select field ==========//
+  select {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 2px solid #ccc;
+    background: white;
+    cursor: pointer;
+    
+    &:focus {
+      outline: none;
+      border-color: #4361ee;
+      box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.1);
+    }
+  }
+}
